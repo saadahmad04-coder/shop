@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - SAK Digital Store</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-laptop-code"></i>
+                    <span class="logo-text">SAK <span class="logo-highlight">Digital</span> Store</span>
+                </a>
+                
+                <input type="checkbox" id="menu-toggle" class="menu-toggle">
+                <label for="menu-toggle" class="menu-btn">
+                    <span class="menu-line"></span>
+                    <span class="menu-line"></span>
+                    <span class="menu-line"></span>
+                </label>
+                
+                <div class="nav-menu">
+                    <a href="index.html" class="nav-link">
+                        <i class="fas fa-home"></i> Home
+                    </a>
+                    <a href="about.html" class="nav-link">
+                        <i class="fas fa-info-circle"></i> About
+                    </a>
+                    <a href="products.html" class="nav-link active">
+                        <i class="fas fa-shopping-bag"></i> Products
+                    </a>
+                    <a href="contact.html" class="nav-link">
+                        <i class="fas fa-address-book"></i> Contact
+                    </a>
+                    <a href="#cart" class="nav-link cart-btn">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">3</span>
+                    </a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Products</h1>
+            <p>Browse our wide collection of premium digital accessories</p>
+        </div>
+    </section>
+
+    <!-- Category Filter -->
+    <section class="category-filter">
+        <div class="container">
+            <div class="filter-buttons">
+                <a href="#mobile" class="filter-btn active">Mobile Accessories</a>
+                <a href="#laptops" class="filter-btn">Laptops</a>
+                <a href="#computers" class="filter-btn">Computer Accessories</a>
+                <a href="#electronics" class="filter-btn">Other Electronics</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mobile Accessories -->
+    <section class="product-category" id="mobile">
+        <div class="container">
+            <div class="category-header">
+                <h2><i class="fas fa-mobile-alt"></i> Mobile Accessories</h2>
+                <p>Cases, chargers, earphones and more for your mobile devices</p>
+            </div>
+            
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-badge hot">Hot</div>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Wireless Earbuds">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Wireless Earbuds Pro</h3>
+                        <p class="product-desc">Noise cancellation, 30hrs battery</p>
+                        <div class="product-price">
+                            <span class="current-price">$49.99</span>
+                            <span class="original-price">$69.99</span>
+                        </div>
+                        <a href="contact.html" class="btn-add-to-cart">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-badge new">New</div>
+                    <div class="product-image">
+                        <img src="power.webp" alt="Power Bank">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Power Bank 30000mAh</h3>
+                        <p class="product-desc">Fast Charging, Dual Output</p>
+                        <div class="product-price">
+                            <span class="current-price">$39.99</span>
+                            <span class="original-price">$49.99</span>
+                        </div>
+                        <a href="contact.html" class="btn-add-to-cart">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="phone case.webp" alt="Phone Case">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Premium Phone Case</h3>
+                        <p class="product-desc">Shockproof, Multiple Colors</p>
+                        <div class="product-price">
+                            <span class="current-price">$19.99</span>
+                        </div>
+                        <a href="contact.html" class="btn-add-to-cart">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="product-badge sale">Sale</div>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Phone Charger">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Fast Phone Charger</h3>
+                        <p class="product-desc">65W, USB-C, Quick Charge 4.0</p>
+                        <div class="product-price">
+                            <span class="current-price">$29.99</span>
+                            <span class="original-price">$39.99</span>
+                        </div>
+                        <a href="contact.html" class="btn-add-to-cart">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Laptops -->
+    <section class="product-category" id="laptops">
+        <div class="container">
+            <div class="category-header">
+                <h2><i class="fas fa-laptop"></i> Laptops</h2>
+                <p>Gaming, business and student laptops for every need</p>
+            </div>
+            
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Gaming Laptop">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Gaming Laptop Pro</h3>
+                        <p class="product-desc">RTX 4060, 16GB RAM, 1TB SSD</p>
+                        <div class="product-price">
+                            <span class="current-price">$1,299.99</span>
+                        </div>
+                        <a href="contact.html" class="btn-add-to-cart">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1603302576837-37561b2e2302?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Business Laptop">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Business Laptop</h3>
+                        <p class="product-desc">Lightweight, 16hr battery, i7 CPU</p>
+                        <div class="product-price">
+                            <span class="current-price">$999.99</span>
+                        </div>
+                        <a href="contact.html" class="btn-add-to-cart">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Student Laptop">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Student Laptop</h3>
+                        <p class="product-desc">Affordable, Lightweight, 8GB RAM</p>
+                        <div class="product-price">
+                            <span class="current-price">$499.99</span>
+                        </div>
+                        <a href="contact.html" class="btn-add-to-cart">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Computer Accessories -->
+    <section class="product-category" id="computers">
+        <div class="container">
+            <div class="category-header">
+                <h2><i class="fas fa-desktop"></i> Computer Accessories</h2>
+                <p>Keyboards, mice, monitors and more for your computer setup</p>
+            </div>
+            
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Mechanical Keyboard">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Mechanical Keyboard</h3>
+                        <p class="product-desc">RGB Backlit, Blue Switches</p>
+                        <div class="product-price">
+                            <span class="current-price">$79.99</span>
+                        </div>
+                        <a href="contact.html" class="btn-add-to-cart">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1527814050087-3793815479db?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Wireless Mouse">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Wireless Mouse</h3>
+                        <p class="product-desc">Ergonomic, 2.4GHz Connection</p>
+                        <div class="product-price">
+                            <span class="current-price">$24.99</span>
+                        </div>
+                        <a href="contact.html" class="btn-add-to-cart">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1593640408182-31c70c8268f5?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Monitor">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">27" Gaming Monitor</h3>
+                        <p class="product-desc">144Hz, 1ms, IPS Panel</p>
+                        <div class="product-price">
+                            <span class="current-price">$299.99</span>
+                        </div>
+                        <a href="contact.html" class="btn-add-to-cart">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Webcam">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">HD Webcam</h3>
+                        <p class="product-desc">1080p, Built-in Mic, Autofocus</p>
+                        <div class="product-price">
+                            <span class="current-price">$59.99</span>
+                        </div>
+                        <a href="contact.html" class="btn-add-to-cart">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="footer-logo">
+                        <i class="fas fa-laptop-code"></i>
+                        <span>SAK <span class="logo-highlight">Digital</span> Store</span>
+                    </a>
+                    <p>Your trusted source for premium electronic accessories at affordable prices since 2020.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Categories</h3>
+                    <ul>
+                        <li><a href="products.html#mobile">Mobile Accessories</a></li>
+                        <li><a href="products.html#laptops">Laptops</a></li>
+                        <li><a href="products.html#computers">Computer Accessories</a></li>
+                        <li><a href="products.html#electronics">Other Electronics</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <ul class="contact-info">
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <span>03198049144</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <span>swabi0054@gmail.com</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>123 Digital Street, Tech City, PK 12345</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 SAK Digital Store. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAK Digital Store - Premium Electronics & Accessories</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-laptop-code"></i>
+                    <span class="logo-text">SAK <span class="logo-highlight">Digital</span> Store</span>
+                </a>
+                
+                <input type="checkbox" id="menu-toggle" class="menu-toggle">
+                <label for="menu-toggle" class="menu-btn">
+                    <span class="menu-line"></span>
+                    <span class="menu-line"></span>
+                    <span class="menu-line"></span>
+                </label>
+                
+                <div class="nav-menu">
+                    <a href="index.html" class="nav-link active">
+                        <i class="fas fa-home"></i> Home
+                    </a>
+                    <a href="about.html" class="nav-link">
+                        <i class="fas fa-info-circle"></i> About
+                    </a>
+                    <a href="products.html" class="nav-link">
+                        <i class="fas fa-shopping-bag"></i> Products
+                    </a>
+                    <a href="contact.html" class="nav-link">
+                        <i class="fas fa-address-book"></i> Contact
+                    </a>
+                    <a href="#cart" class="nav-link cart-btn">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">3</span>
+                    </a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">Premium Digital <span class="highlight">Accessories</span></h1>
+                    <p class="hero-subtitle">Your one-stop destination for mobile accessories, laptops, computers, and cutting-edge electronics at unbeatable prices.</p>
+                    <div class="hero-buttons">
+                        <a href="products.html" class="btn btn-primary">
+                            Shop Now <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="#featured" class="btn btn-secondary">
+                            View Offers
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1556656793-08538906a9f8?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Electronic Accessories">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shipping-fast"></i>
+                    </div>
+                    <h3>Free Shipping</h3>
+                    <p>On orders above $100</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Warranty</h3>
+                    <p>1 Year Guarantee</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>24/7 Support</h3>
+                    <p>Customer Service</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-undo"></i>
+                    </div>
+                    <h3>Easy Returns</h3>
+                    <p>30 Day Policy</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="featured-products" id="featured">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Products</h2>
+                <p class="section-subtitle">Top selling products this week</p>
+            </div>
+            
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-badge hot">Hot</div>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Wireless Earbuds">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Wireless Earbuds Pro</h3>
+                        <p class="product-desc">Noise cancellation, 30hrs battery</p>
+                        <div class="product-price">
+                            <span class="current-price">$49.99</span>
+                            <span class="original-price">$69.99</span>
+                        </div>
+                        <a href="contact.html" class="btn-add-to-cart">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Gaming Laptop">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Gaming Laptop Pro</h3>
+                        <p class="product-desc">RTX 4060, 16GB RAM, 1TB SSD</p>
+                        <div class="product-price">
+                            <span class="current-price">$1,299.99</span>
+                        </div>
+                        <a href="contact.html" class="btn-add-to-cart">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-badge new">New</div>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Mechanical Keyboard">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Mechanical Keyboard</h3>
+                        <p class="product-desc">RGB Backlit, Blue Switches</p>
+                        <div class="product-price">
+                            <span class="current-price">$79.99</span>
+                        </div>
+                        <a href="contact.html" class="btn-add-to-cart">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="product-badge sale">Sale</div>
+                    <div class="product-image">
+                        <img src="power.webp" alt="Power Bank">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Power Bank 30000mAh</h3>
+                        <p class="product-desc">Fast Charging, Dual Output</p>
+                        <div class="product-price">
+                            <span class="current-price">$39.99</span>
+                            <span class="original-price">$49.99</span>
+                        </div>
+                        <a href="contact.html" class="btn-add-to-cart">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="view-all">
+                <a href="products.html" class="btn btn-outline">View All Products</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Shop by Category</h2>
+                <p class="section-subtitle">Find products by category</p>
+            </div>
+            
+            <div class="categories-grid">
+                <a href="products.html#mobile" class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Mobile Accessories</h3>
+                    <p>Cases, chargers, earphones & more</p>
+                </a>
+                
+                <a href="products.html#laptops" class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-laptop"></i>
+                    </div>
+                    <h3>Laptops</h3>
+                    <p>Gaming, business & student laptops</p>
+                </a>
+                
+                <a href="products.html#computers" class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-desktop"></i>
+                    </div>
+                    <h3>Computer Accessories</h3>
+                    <p>Keyboards, mice, monitors & more</p>
+                </a>
+                
+                <a href="products.html#electronics" class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-headphones"></i>
+                    </div>
+                    <h3>Other Electronics</h3>
+                    <p>Smart watches, speakers & gadgets</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Get 20% Off Your First Order</h2>
+                <p>Subscribe to our newsletter and get exclusive deals</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="footer-logo">
+                        <i class="fas fa-laptop-code"></i>
+                        <span>SAK <span class="logo-highlight">Digital</span> Store</span>
+                    </a>
+                    <p>Your trusted source for premium electronic accessories at affordable prices since 2020.</p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/share/1D6FtDaNDF/"><i class="fab fa-facebook"></i></a>
+                        <a href="https://www.instagram.com/saad.ahmad.khan.299897?igsh=dDlybnRueDZlYjU3"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.tiktok.com/@cani5409"><i class="fab fa-tiktok"></i></a>  
+                        <a href="https://youtube.com/@qiratandmotivation?si=4hDaGPE8FZYUT79Q"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Categories</h3>
+                    <ul>
+                        <li><a href="products.html#mobile">Mobile Accessories</a></li>
+                        <li><a href="products.html#laptops">Laptops</a></li>
+                        <li><a href="products.html#computers">Computer Accessories</a></li>
+                        <li><a href="products.html#electronics">Other Electronics</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <ul class="contact-info">
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <span>03198049144</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <span>swabi0054@gmail.com</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>village jalsai district swabi kpk,pakistan</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 SAK Digital Store. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
